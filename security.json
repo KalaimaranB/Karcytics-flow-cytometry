@@ -1,7 +1,7 @@
 {
     "security_version": 1,
     "plugin_id": "flow_cytometry",
-    "manifest_hash": "52e0a29771f599fd833db899237102fae4d8c4f949b2647da2b80d4c84d83f37",
+    "manifest_hash": "fa73a6c4a1e473341831e3640adef37ebfc6e39878700844a3de50358f632e4c",
     "exclusions": [
         "tests"
     ],

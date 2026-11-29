@@ -1,6 +1,6 @@
 [project]
 name = "flow_cytometry"
-version = "1.1.1"
+version = "1.1.2"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.11, <3.13"
@@ -45,7 +45,7 @@ dev = [
 ]
 
 [tool.karcytics.plugin]
-released_at = "2026-11-25"
+released_at = "2026-11-28"
 id = "flow_cytometry"
 display_name = "Flow Cytometry"
 min_core_version = "2.1.0"
@@ -53,6 +53,10 @@ entry_point = "karcytics_plugins.flow_cytometry:initialize"
 process_model = "isolated"
 is_beta = false
 release_notes = """
+Flow Cytometry 1.1.2
+
+- Course editions of Karcytics (such as MICB 323) can add their course surveys to the Academy: one at the start of Course 1 and one at the end of Course 3, each with a link and a QR code.
+
 Flow Cytometry 1.1.1
 
 - Your license (for example "Class license · UBC MICB 323") now shows in the module's footer.
