@@ -1,7 +1,7 @@
 {
     "security_version": 1,
     "plugin_id": "flow_cytometry",
-    "manifest_hash": "712b23bff8a8e37c2ace1d26a895068bad4ccedcf1535c87849380e3a1b1ddb6",
+    "manifest_hash": "52e0a29771f599fd833db899237102fae4d8c4f949b2647da2b80d4c84d83f37",
     "exclusions": [
         "tests"
     ],
@@ -175,6 +175,8 @@
         "src/karcytics_plugins/flow_cytometry/logo_backup.png": "0cc11ffdf3d4f1fe1c7ac0ff5560d03270cacaf4953e3d8b0f014d204a81de99",
         "src/karcytics_plugins/flow_cytometry/main_tabs.py": "40cc84dd49914b73870441274c80ebfaf3d890fa1459484a7c429c0e2f2418d6",
         "src/karcytics_plugins/flow_cytometry/tutorials/assets/demo_tutorial.fcs": "ae0248fb1d3a5d944a61a3ea83f3c8c8c2b8f2794ea6d1b17b6a009622e5bbd0",
+        "src/karcytics_plugins/flow_cytometry/tutorials/assets/micb323_survey_end.png": "82a9384e976be94e1750adc52dcd6c1767b68257377f8f24e85416e1179d3ec9",
+        "src/karcytics_plugins/flow_cytometry/tutorials/assets/micb323_survey_start.png": "91215d880826566f06b9d9d191368237ab590dcf2742b4e2a79cfd7a232eef38",
         "src/karcytics_plugins/flow_cytometry/tutorials/constants.py": "1d2345de08c09f5fdc057934e80fde0aa7c12f83a75354e2c7c48bd99c9e0a93",
         "src/karcytics_plugins/flow_cytometry/tutorials/core_intro_handoff.py": "fded062163fea169282db512e561c5a59fa2a54a0f4f7b7ddcc8a8097450816b",
         "src/karcytics_plugins/flow_cytometry/tutorials/course1.py": "007029e2ad6758e140a7de9ad4679ae2b4817e4d239e1e026d5c19e255ab34a1",
@@ -184,7 +186,7 @@
         "src/karcytics_plugins/flow_cytometry/tutorials/course5.py": "7e2a82f64970eb5d112d1d7dfbadd0ecd15c1c03cf512fee6fadb0bcdc8e3b84",
         "src/karcytics_plugins/flow_cytometry/tutorials/course6.py": "7c5dea5aca82bb67abe71a66d09191369648f539cffbafc26bbcbb9061e14bcf",
         "src/karcytics_plugins/flow_cytometry/tutorials/course_second_opinions.py": "72c75b0cfc884ab0dc198efcb3daf1dd68c0324948f4a6077552bb5f4d69f4a3",
-        "src/karcytics_plugins/flow_cytometry/tutorials/course_surveys.py": "d038270a46c239fc2441bc4c0704234885200393b240c6e8ae4ffd32513f5fc7",
+        "src/karcytics_plugins/flow_cytometry/tutorials/course_surveys.py": "fa115cbbdc12d44b842f74a1844ea79e8c8ba966e6fe5873a18c1a9049b9c258",
         "src/karcytics_plugins/flow_cytometry/tutorials/courses.py": "85ea9ba9e4191f5621680814d4e1fb104913c125245647048aba334d9246fbc7",
         "src/karcytics_plugins/flow_cytometry/tutorials/tutorial_assets.py": "ce5c3a4d18fe65ac12743734643c9dde29459d76317a42cc0ba3ac440647cafc",
         "src/karcytics_plugins/flow_cytometry/tutorials/validators/__init__.py": "7c891439c1df853d8f0e3eaf8972f1a5c2b7e210be76450f6d811493d64671e5",

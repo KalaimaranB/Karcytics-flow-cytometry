@@ -175,4 +175,4 @@ dev = [
 ]
 
 [tool.setuptools.package-data]
-"karcytics_plugins.flow_cytometry" = ["workflows/*.json", "tutorials/assets/*.fcs"]
+"karcytics_plugins.flow_cytometry" = ["workflows/*.json", "tutorials/assets/*.fcs", "tutorials/assets/*.png"]

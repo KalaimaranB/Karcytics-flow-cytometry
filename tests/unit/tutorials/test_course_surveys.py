@@ -38,6 +38,13 @@ def test_surveys_open_course_1_and_close_course_3(links: None) -> None:
     assert c3.get_main_path()[-1] == "survey_end"
     assert "https://example.org/post" in c3.steps[-1].text
     assert c3.steps[-1].next_step_id is None  # still the course's end
+    assert "<img" in c1.steps[0].text and "micb323&#95;survey&#95;start.png" in c1.steps[0].text
+
+
+def test_real_micb323_links_and_qr_codes_ship() -> None:
+    for point in ("start", "end"):
+        assert cs.survey_url(point, "micb323").startswith("https://ubc.ca1.qualtrics.com/")
+        assert (cs.ASSETS / f"micb323_survey_{point}.png").is_file()
 
 
 def test_missing_link_leaves_that_step_out(monkeypatch: pytest.MonkeyPatch) -> None:
