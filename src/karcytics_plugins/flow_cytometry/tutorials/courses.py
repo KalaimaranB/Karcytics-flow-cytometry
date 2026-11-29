@@ -19,6 +19,11 @@ from .course4 import course_4_analysis
 from .course5 import course_5_sample_lens
 from .course6 import course_6_reporting
 from .course_second_opinions import course_second_opinions
+from .course_surveys import add_end_survey, add_start_survey
+
+# A course edition (e.g. MICB 323) adds its survey steps; everyone else gets the courses as is.
+add_start_survey(course_1_fundamentals)
+add_end_survey(course_3_gating)
 
 # Every flow course, in the order a learner takes them.
 COURSES = (
